@@ -1,0 +1,21 @@
+name: dialog_builder
+description: A stunning, fully dynamic, and customizable dialog package for Flutter apps, natively supporting Android and iOS with professional-level UI alerts.
+version: 1.0.0
+homepage: https://github.com/mahmudul-hasan-exe/dialog_builder
+repository: https://github.com/mahmudul-hasan-exe/dialog_builder
+issue_tracker: https://github.com/mahmudul-hasan-exe/dialog_builder/issues
+
+environment:
+  sdk: '>=3.2.0 <4.0.0'
+  flutter: ">=3.16.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  google_fonts: ^8.0.2
+  iconly: ^1.0.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
